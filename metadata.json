@@ -1,0 +1,8 @@
+{
+  "name": "Remix FocusSpace - Study \u0026 Productivity",
+  "description": "A calming study productivity app featuring focus timers, synthesized ambient soundscapes, task management with points, reward store, community hub, and Gemini AI study assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,46 @@
+<div [class]="themeClasses()">
+  @if (!store.user().isAuthenticated) {
+    <app-auth />
+  } @else {
+    <div class="flex flex-col lg:flex-row min-h-screen">
+      <!-- Persistent Sidebar -->
+      <app-sidebar />
+
+      <!-- Main View Content Area -->
+      <main class="flex-1 overflow-x-hidden min-h-screen pb-12">
+        @switch (store.activeView()) {
+          @case ('dashboard') {
+            <app-dashboard />
+          }
+          @case ('tasks') {
+            <app-dashboard />
+          }
+          @case ('focus') {
+            <app-focus-mode />
+          }
+          @case ('store') {
+            <app-store />
+          }
+          @case ('community') {
+            <app-community />
+          }
+          @case ('ai') {
+            <app-ai-assistant />
+          }
+          @case ('profile') {
+            <app-profile />
+          }
+          @case ('settings') {
+            <app-settings />
+          }
+          @case ('support') {
+            <app-support />
+          }
+          @default {
+            <app-dashboard />
+          }
+        }
+      </main>
+    </div>
+  }
+</div>
